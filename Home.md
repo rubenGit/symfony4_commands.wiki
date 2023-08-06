@@ -83,5 +83,6 @@ php bin/console make:controller Default
 ./bin/console make:twig-extension
 
 **CREATE REGISTER USER IN SYMFONY WITH ALL**
+
  php bin/console make:registration-form
 
