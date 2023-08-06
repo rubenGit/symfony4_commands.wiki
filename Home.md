@@ -1,26 +1,26 @@
-0: Symfony nuevo proyecto: 
+**0: Symfony nuevo proyecto: **
 
 composer create-project symfony/skeleton my-proyect 
 
 composer create-project symfony/website-skeleton my-project
 
-0.1: Arrancar un proyecto:
+**0.1: Arrancar un proyecto:**
 
 php -S 127.0.0.1:8000 -t public
 
 bin/console server:run
 
-0.2: Instalar paquetes con flex:
+**0.2: Instalar paquetes con flex:**
 
 Recetas flex
 
-0.3: Configuracion base de datos: 
+**0.3: Configuracion base de datos: **
 
 DATABASE_URL=mysql://db_user:db_password@127.0.0.1:3306/db_name
 
 DATABASE_URL=mysql://root:root@127.0.0.1:3306/prueba
 
-0.4: Comandos base de datos:
+**0.4: Comandos base de datos:**
 
 ./bin/console doc:data:cre 
 
@@ -38,7 +38,7 @@ DATABASE_URL=mysql://root:root@127.0.0.1:3306/prueba
 
 ./bin/console doctrine:migrations:status
 
-0.5: Comandos Servicios:
+**0.5: Comandos Servicios:**
 
 VER INFO servicio especifico:
 
@@ -50,7 +50,7 @@ VER LISTA de servicios registrados:
 
 0.6: Doctrine Fixtures:
 
-INSTALACION:
+**INSTALACION:**
 
 composer require --dev doctrine/doctrine-fixtures-bundle
 
@@ -59,7 +59,7 @@ CARGAR FIXTURES:
 php bin/console doctrine:fixtures:load
  
 
-Consultas desde doctrine: 
+**Consultas desde doctrine: **
 
 ./bin/console doctrine:query:sql "SELECT * FROM article"
 
@@ -68,17 +68,20 @@ Consultas desde doctrine:
 ./bin/console make:entity --regenerate App
  
 
-1: Comands
+**1: Comands**
 
-Create controller:
+**Create controller:**
 
 php bin/console make:controller Default
 
-Cache:
+**Cache:**
 
 ./bin/console cache:clear
 
-Create twig extension: 
-
+**Create twig extension: **
 
 ./bin/console make:twig-extension
+
+**CREATE REGISTER USER IN SYMFONY WITH ALL**
+ php bin/console make:registration-form
+
